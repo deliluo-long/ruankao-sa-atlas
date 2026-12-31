@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#112E32">
+  <title>系统分析师 · 应试知识图谱</title>
+  <meta name="description" content="2027 上半年软考高级系统分析师交互式应试知识图谱：113 个精讲点、131 张高频速记卡、56 个英语词、自测与案例论文实战。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/home" aria-label="返回学习地图">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44" width="38" height="38" fill="none">
+            <rect x="2" y="2" width="40" height="40" rx="6" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M10 15h10l5 7h9M10 29h9l6-7M22 15h12M14 22h4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="10" cy="15" r="3" fill="#FF6B35" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="10" cy="29" r="3" fill="#FFE27A" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="34" cy="15" r="3" fill="#B9DFD0" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="34" cy="22" r="3" fill="#1D5CFF" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="25" cy="29" r="2.6" fill="#B9DFD0" stroke="currentColor" stroke-width="1.8"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">考典</span>
+          <span class="brand-sub">系统分析师 · 应试图谱</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <button type="button" class="nav-item is-active" data-view="home">学习地图</button>
+        <button type="button" class="nav-item" data-view="points">考点精讲</button>
+        <button type="button" class="nav-item" data-view="cards">高频速背</button>
+        <button type="button" class="nav-item" data-view="sheet">公式速查</button>
+        <button type="button" class="nav-item" data-view="quiz">自测</button>
+        <button type="button" class="nav-item" data-view="apply">案例论文</button>
+      </nav>
+
+      <div class="top-actions">
+        <button type="button" class="search-trigger" id="searchOpen" aria-label="搜索知识点、卡片、公式" aria-haspopup="dialog" aria-controls="searchDialog">
+          <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>搜知识点、卡片、公式</span>
+          <kbd>/</kbd>
+        </button>
+        <button type="button" class="icon-button" id="resetBtn" title="重置学习进度" aria-label="重置学习进度">
+          <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path d="M4 9a6 6 0 1 1 1.6 5.3M4 4v5h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" aria-label="移动端导航">
+      <button type="button" class="nav-item is-active" data-view="home">学习地图</button>
+      <button type="button" class="nav-item" data-view="points">精讲</button>
+      <button type="button" class="nav-item" data-view="cards">速背</button>
+      <button type="button" class="nav-item" data-view="sheet">速查</button>
+      <button type="button" class="nav-item" data-view="quiz">自测</button>
+      <button type="button" class="nav-item" data-view="apply">案例论文</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== 学习地图 ===================== -->
+    <section class="view" id="view-home" aria-labelledby="homeTitle">
+      <div class="container">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="hero-eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span>2027 上半年 · 软考高级系统分析师</p>
+            <h1 id="homeTitle">把系统分析师的<br>知识，讲成<span class="marker">人话</span>。</h1>
+            <p class="hero-lead">不背整本教程，先把每个考点讲明白，再用口诀收住，最后在真题里认出来。113 个精讲点、131 张高频速记卡，都从这里开始。</p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary" id="startTodayBtn">开始今日学习 <span aria-hidden="true">↘</span></button>
+              <button type="button" class="btn btn-outline" id="heroShuffleBtn">随机抽背一张</button>
+            </div>
+            <div class="hero-facts" aria-label="内容规模">
+              <span><strong id="factPoints">113</strong> 精讲点</span>
+              <span><strong id="factP0">35</strong> 高频 P0</span>
+              <span><strong id="factCards">131</strong> 速记卡</span>
+              <span><strong id="factQuiz">113</strong> 道自测</span>
+            </div>
+          </div>
+
+          <aside class="daily-sheet" id="dailySheet" aria-label="今日一考点">
+            <div class="sheet-corner" aria-hidden="true"></div>
+            <div class="sheet-head">
+              <span class="sheet-stamp">今日一考点</span>
+              <span class="sheet-id" id="dailyId">M7-07</span>
+            </div>
+            <p class="sheet-module" id="dailyModule">软件工程 · P0 高频</p>
+            <h2 class="sheet-title" id="dailyTitle">DFD 四要素、错误类型与数据字典</h2>
+            <p class="sheet-plain" id="dailyPlain">数据流图(DFD)是结构化分析画“数据怎么加工和流动”的图……</p>
+            <div class="sheet-rule" aria-hidden="true"></div>
+            <div class="sheet-actions">
+              <button type="button" class="text-link" id="dailyOpenBtn">读完整精讲 <span aria-hidden="true">→</span></button>
+              <button type="button" class="text-link muted" id="dailyNextBtn">换一张</button>
+            </div>
+            <div class="sheet-annotation" id="dailyTag">高频考点 · 先懂再背</div>
+          </aside>
+        </div>
+
+        <section class="home-progress" aria-label="学习进度">
+          <div class="progress-copy">
+            <span class="mini-label">你的进度</span>
+            <strong id="homeProgressText">已掌握 0 / 113 个精讲点</strong>
+          </div>
+          <div class="progress-track progress-track-wide"><span id="homeProgressBar" class="progress-fill" style="width:0%"></span></div>
+          <div class="progress-side" id="homeProgressSide">速记卡 0 / 131 · 小测未开始</div>
+        </section>
+
+        <section class="home-section" aria-labelledby="mapTitle">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker"><span>01</span> 复习航线</p>
+              <h2 id="mapTitle">13 个模块，沿着真题的脉络走</h2>
+            </div>
+            <p class="section-note">大块知识先理解，再用卡片封住；点击模块进入精讲，进度按你的掌握状态真实记录。</p>
+          </div>
+          <div class="module-grid" id="moduleGrid"></div>
+        </section>
+
+        <section class="home-section sprint-section" aria-labelledby="sprintTitle">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker"><span>02</span> 高频冲刺</p>
+              <h2 id="sprintTitle">这些地方，真题真的会反复来</h2>
+            </div>
+            <p class="section-note">P0 是必须拿下的得分点：先看“人话解释”，再遮住要点自测，不会就回到模块精讲。</p>
+          </div>
+          <div class="sprint-grid" id="sprintGrid"></div>
+        </section>
+
+        <section class="study-loop" aria-label="学习方法">
+          <div class="loop-head">
+            <p class="section-kicker light"><span>03</span> 学习闭环</p>
+            <h2>别从第一页开始“看教程”。</h2>
+          </div>
+          <div class="loop-steps">
+            <article>
+              <span class="loop-glyph">懂</span>
+              <h3>先把话说圆</h3>
+              <p>每个考点先看人话版和类比，能用自己的语言讲一遍，再进细节。</p>
+            </article>
+            <article>
+              <span class="loop-glyph">记</span>
+              <h3>用卡片封顶</h3>
+              <p>核心结论、易错点、真题考法压成一张卡；翻面自测，记不住就抽回炉。</p>
+            </article>
+            <article>
+              <span class="loop-glyph">用</span>
+              <h3>到题里认出来</h3>
+              <p>公式练手算，案例套采分骨架，论文按八方向换骨，不在考场上第一次见。</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===================== 考点精讲 ===================== -->
+    <section class="view hidden" id="view-points" aria-label="考点精讲">
+      <div class="study-layout">
+        <aside class="library-rail" aria-label="模块与考点列表">
+          <div class="rail-head">
+            <span class="mini-label">模块轨道</span>
+            <span class="rail-count" id="railModuleProgress"></span>
+          </div>
+          <div class="rail-modules" id="railModules"></div>
+          <div class="rail-divider"></div>
+          <div class="rail-head rail-head-small">
+            <span class="mini-label">本模块考点</span>
+            <span class="rail-count" id="railPointCount"></span>
+          </div>
+          <div class="rail-points" id="railPoints"></div>
+        </aside>
+
+        <div class="point-stage">
+          <div class="stage-toolbar" aria-label="筛选考点">
+            <div class="segmented" id="levelFilter" role="group" aria-label="按考频筛选">
+              <button type="button" data-level="all" class="is-active">全部</button>
+              <button type="button" data-level="P0">P0 高频</button>
+              <button type="button" data-level="P1">P1</button>
+              <button type="button" data-level="P2">P2</button>
+            </div>
+            <label class="select-wrap">
+              <span class="sr-only">按掌握状态筛选</span>
+              <select id="statusFilter" aria-label="按掌握状态筛选">
+                <option value="all">全部状态</option>
+                <option value="unmastered">未掌握</option>
+                <option value="review">待复习</option>
+                <option value="mastered">已掌握</option>
+              </select>
+            </label>
+            <label class="select-wrap mobile-only">
+              <span class="sr-only">选择模块</span>
+              <select id="mobileModuleSelect" aria-label="选择模块"></select>
+            </label>
+            <label class="select-wrap mobile-only point-select-wrap">
+              <span class="sr-only">选择考点</span>
+              <select id="mobilePointSelect" aria-label="选择考点"></select>
+            </label>
+            <span class="stage-count" id="stageCount"></span>
+          </div>
+          <article class="point-detail" id="pointDetail" aria-live="polite"></article>
+        </div>
+
+        <aside class="margin-note" id="pointMargin" aria-label="考点便签"></aside>
+      </div>
+    </section>
+
+    <!-- ===================== 高频速背 ===================== -->
+    <section class="view hidden" id="view-cards" aria-labelledby="cardsTitle">
+      <div class="container cards-container">
+        <div class="section-heading compact">
+          <div>
+            <p class="section-kicker"><span>02</span> 高频速背</p>
+            <h2 id="cardsTitle">翻一张，就把一个考点收进口袋</h2>
+          </div>
+          <p class="section-note">先自己答，再翻面。记住的进“已记住”，卡壳的留下“再练一次”——下次随机抽到它。</p>
+        </div>
+
+        <div class="cards-workbench">
+          <aside class="cards-panel" aria-label="速背筛选">
+            <div class="mode-switch" role="group" aria-label="速背内容">
+              <button type="button" id="modeCards" class="is-active" aria-pressed="true">速记卡 <span id="modeCardCount">131</span></button>
+              <button type="button" id="modeVocab" aria-pressed="false">英语词卡 <span id="modeVocabCount">56</span></button>
+            </div>
+            <div id="cardFilters">
+              <label class="field-label" for="cardModuleFilter">模块</label>
+              <select id="cardModuleFilter" aria-label="按模块筛选速记卡"></select>
+              <label class="field-label" for="cardStatusFilter">状态</label>
+              <select id="cardStatusFilter" aria-label="按记忆状态筛选速记卡">
+                <option value="all">全部卡片</option>
+                <option value="unmastered">未掌握</option>
+                <option value="again">再练一次</option>
+                <option value="new">还没翻过</option>
+                <option value="known">已记住</option>
+              </select>
+              <button type="button" class="btn btn-outline btn-full" id="randomCardBtn">随机抽一张</button>
+            </div>
+            <div class="cards-progress">
+              <div class="progress-top"><span>已记住</span><strong id="cardProgressText">0 / 131</strong></div>
+              <div class="progress-track"><span class="progress-fill" id="cardProgressBar" style="width:0%"></span></div>
+              <p class="progress-hint" id="cardProgressHint">先看卡片正面，点击卡片翻面。</p>
+            </div>
+            <p class="key-hint"><kbd>空格</kbd> 翻面 <kbd>←</kbd><kbd>→</kbd> 切换</p>
+          </aside>
+
+          <div class="flash-stage">
+            <div id="flashArea">
+              <div class="flash-toolbar">
+                <span id="cardCounter">第 1 / 131 张</span>
+                <span id="cardGroupLabel"></span>
+              </div>
+              <article class="flashcard" id="flashCard" tabindex="0" role="button" aria-label="点击翻面查看答案" aria-expanded="false"></article>
+              <div class="flash-actions" id="flashActions">
+                <button type="button" class="btn btn-ghost" id="cardAgainBtn">再练一次</button>
+                <button type="button" class="btn btn-primary" id="cardFlipBtn">看答案</button>
+                <button type="button" class="btn btn-outline" id="cardKnownBtn">记住了</button>
+              </div>
+              <div class="flash-nav">
+                <button type="button" class="btn btn-ghost" id="prevCardBtn">← 上一张</button>
+                <button type="button" class="btn btn-ghost" id="nextCardBtn">下一张 →</button>
+              </div>
+            </div>
+
+            <div id="vocabArea" class="hidden">
+              <div class="flash-toolbar">
+                <span id="vocabCount">56 个技术高频词</span>
+                <button type="button" class="text-link" id="vocabRevealAll">全部显示</button>
+              </div>
+              <div class="vocab-grid" id="vocabGrid"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 公式速查 ===================== -->
+    <section class="view hidden" id="view-sheet" aria-labelledby="sheetTitle">
+      <div class="container">
+        <div class="section-heading compact">
+          <div>
+            <p class="section-kicker"><span>03</span> 公式与易混</p>
+            <h2 id="sheetTitle">考场上，别在“会但记混”上丢分</h2>
+          </div>
+          <p class="section-note">把公式的来源、例题和坑放在一起；易混概念成对看，比单背十个定义更牢。</p>
+        </div>
+        <div class="sheet-filter-row">
+          <label class="search-inline">
+            <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <input type="search" id="sheetFilter" placeholder="筛公式、易混点，如“缓存”“EVM”“SAAM”" autocomplete="off">
+          </label>
+          <span id="sheetFilterCount" class="stage-count"></span>
+        </div>
+        <section class="sheet-section">
+          <div class="sheet-section-head"><h3>公式速查</h3><span class="count-badge" id="formulaCount">14</span><p>先写公式，再代数字，最后检查单位。</p></div>
+          <div class="formula-grid" id="formulaGrid"></div>
+        </section>
+        <section class="sheet-section">
+          <div class="sheet-section-head"><h3>易混对比</h3><span class="count-badge" id="confusionCount">20</span><p>成对看区别，记住“最容易反的那一句”。</p></div>
+          <div class="confusion-list" id="confusionList"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ===================== 自测 ===================== -->
+    <section class="view hidden" id="view-quiz" aria-labelledby="quizTitle">
+      <div class="container quiz-container">
+        <div class="section-heading compact">
+          <div>
+            <p class="section-kicker"><span>04</span> 十题小测</p>
+            <h2 id="quizTitle">用 10 道题，把知识叫醒</h2>
+          </div>
+          <p class="section-note">随机抽题、即时解析、记录最好成绩。选错不怕，怕的是没看见自己为什么错。</p>
+        </div>
+
+        <div id="quizStart" class="quiz-card start-card">
+          <div class="quiz-start-art" aria-hidden="true"><span>10</span><small>题</small></div>
+          <div class="quiz-start-copy">
+            <h3>一组 10 题，覆盖核心模块</h3>
+            <p id="quizPoolNote">从 113 道精讲自测中随机抽取。每个选项点击后立即揭晓对错和解析。</p>
+            <div class="quiz-start-controls">
+              <label class="select-wrap"><span class="sr-only">选择题库模块</span><select id="quizModuleFilter"></select></label>
+              <button type="button" class="btn btn-primary" id="quizStartBtn">开始 10 题小测</button>
+            </div>
+            <div class="quiz-stats" id="quizStats"></div>
+          </div>
+        </div>
+
+        <div id="quizRun" class="quiz-card hidden" aria-live="polite"></div>
+        <div id="quizResult" class="quiz-card hidden" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 案例与论文 ===================== -->
+    <section class="view hidden" id="view-apply" aria-labelledby="applyTitle">
+      <div class="container">
+        <div class="section-heading compact">
+          <div>
+            <p class="section-kicker"><span>05</span> 案例与论文</p>
+            <h2 id="applyTitle">把“懂了”变成“写得出”</h2>
+          </div>
+          <p class="section-note">案例练采分结构，论文练项目叙述；打开模板后先看骨架，再合上，用自己的话复述一遍。</p>
+        </div>
+        <div class="apply-tabs" role="tablist" aria-label="案例与论文">
+          <button type="button" role="tab" id="tabCases" aria-selected="true" aria-controls="applyPanel" data-apply="case" class="is-active">案例模板 <span id="caseCountBadge">12</span></button>
+          <button type="button" role="tab" id="tabEssays" aria-selected="false" aria-controls="applyPanel" data-apply="essay">论文方向 <span id="essayCountBadge">8</span></button>
+        </div>
+        <div id="applyPanel" role="tabpanel" aria-labelledby="tabCases"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>考典 · 系统分析师应试图谱</strong>
+        <p>内容来自本地知识文档与高频速记卡；2026 为系统架构设计师迁移题，2027 考试安排以官方为准。</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="text-link" data-view="points">开始精讲</button>
+        <button type="button" class="text-link" data-view="cards">去翻卡</button>
+        <button type="button" class="text-link" data-view="sheet">看公式</button>
+        <span class="footer-version">离线可用 · v1.0</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="search-dialog" id="searchDialog" aria-labelledby="searchTitle">
+    <div class="search-box">
+      <div class="search-head">
+        <h2 id="searchTitle" class="sr-only">全局搜索</h2>
+        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <input id="globalSearch" type="search" placeholder="搜“缓存击穿”“ATAM”“CQRS”“大模型幻觉”……" autocomplete="off" spellcheck="false">
+        <button type="button" class="dialog-close" id="searchClose" aria-label="关闭搜索">Esc</button>
+      </div>
+      <div class="search-suggest" id="searchSuggest">输入关键词，或直接点一个：<button type="button" data-q="缓存击穿">缓存击穿</button><button type="button" data-q="ATAM">ATAM</button><button type="button" data-q="CQRS">CQRS</button><button type="button" data-q="大模型幻觉">大模型幻觉</button></div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
