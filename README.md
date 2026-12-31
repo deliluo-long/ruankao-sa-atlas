@@ -165,6 +165,7 @@ python data_src\build_data.py
 - 仓库：`deliluo-long/ruankao-sa-atlas`，`main` 分支根目录即站点根；含 `.nojekyll`，无需 Actions/Jekyll 构建。
 - Pages 源：`main` 分支 `/`，与示例仓库 `baisha-jiaxu-green-designer` 相同的 branch/root 方式。
 - 在线地址：<https://deliluo-long.github.io/ruankao-sa-atlas/>
+- 线上实测（2026-12-31）：`index.html`、`styles.css`、`data.js`、`app.js` 均返回 HTTP 200 且字节数与本地一致；浏览器直接打开在线地址后可渲染 113/35/131/113 的统计、13 张模块卡与 8 个 P0 快捷入口；页面使用内嵌 SVG favicon，不产生 favicon 404。
 
 发布后如果打开显示 404，先确认仓库为 Public、Pages 源为 `main /`，等待 1–2 分钟构建完成；本地离线版不依赖该步骤。
 
